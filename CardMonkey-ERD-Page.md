@@ -1,5 +1,5 @@
 
-## * 카드몽키 ERD : 20230216 초안
+## * 20230216 초안
 <details>
 <summary> ERD 초안</summary>
 <div markdown="1">
@@ -10,6 +10,6 @@
 </details>
 
 
-## * 카드몽키 ERD : 20230224 최종본
+## * 20230224 최종본
 ![KDT3_CardMonkey-2](https://user-images.githubusercontent.com/50852143/221097705-355a61d3-b609-40f8-b1ac-79346c99b9c1.png)
 
